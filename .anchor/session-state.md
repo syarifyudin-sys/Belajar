@@ -1,20 +1,21 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-02 20:58:01_  ·  branch: `ccr-05138cc0-xn6dye`
+_Updated: 2026-12-02 20:59:31_  ·  branch: `ccr-05138cc0-xn6dye`
 
 ## Uncommitted changes
 ```
-?? .anchor/
+ M .anchor/session-state.md
 ```
 
 Diff stat:
 ```
-
+ .anchor/session-state.md | 15 ++-------------
+ 1 file changed, 2 insertions(+), 13 deletions(-)
 ```
 
 ## Recent commits
 ```
-(no history)
+26c273b Add auto-saved session state checkpoint
 ```
 
 ## Resume
